@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Uploaded files
+uploads/
+
+# Database
+*.db
+*.sqlite3
+
+#google_cred
+google_cred.json
+*.json

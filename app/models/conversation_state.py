@@ -1,0 +1,16 @@
+from enum import Enum
+
+
+class ConversationState(str, Enum):
+
+    IDLE = "IDLE"
+
+    GENERAL_CHAT = "GENERAL_CHAT"
+
+    COLLECTING_TICKET = "COLLECTING_TICKET"
+
+    PROCESSING_TICKET = "PROCESSING_TICKET"
+
+    WAITING_HUMAN = "WAITING_HUMAN"
+
+    COMPLETED = "COMPLETED"
